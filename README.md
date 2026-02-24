@@ -70,21 +70,7 @@ Then run cells sequentially or execute all via `Kernel > Restart & Run All`.
 - **pandas**: Data manipulation, groupby, pivot operations
 - **numpy**: Numerical computations
 - **matplotlib & seaborn**: Visualizations
-- **scikit-learn**: (Optional) For future predictive models
-
-## Next Steps / Improvements
-
-- [ ] Statistical hypothesis testing (Mann-Whitney U, Chi-square)
-- [ ] ROC curves by feature thresholds
-- [ ] Customer segmentation clustering (K-means, RFM)
-- [ ] Missing value imputation strategy
-- [ ] Predictive model pipeline (logistic regression, XGBoost)
-- [ ] Confidence intervals on segment churn rates
 
 ## Author
 
 Ahmet Salih Temel
-
-## License
-
-See LICENSE file (if applicable)
